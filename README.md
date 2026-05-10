@@ -4,8 +4,8 @@ MLTL satisfiability checker using fast Boolean translation to Z3.
 
 ## Requirements
 
-C++ compiler
-Z3 (https://github.com/Z3Prover/z3)
+- C++ compiler
+- Z3 (https://github.com/Z3Prover/z3)
 
 ## Build
 
